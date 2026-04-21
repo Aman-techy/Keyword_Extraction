@@ -1,5 +1,5 @@
-tensorflow-cpu==2.14.1
-streamlit==1.36.0
-numpy==1.26.4
-pandas==2.1.4
-nltk==3.8.1
+tensorflow-cpu
+streamlit
+numpy
+pandas
+nltk
